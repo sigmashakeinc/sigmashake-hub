@@ -1,0 +1,4087 @@
+{
+  "generated_at": "2026-12-20T17:16:25.086Z",
+  "rulesets": [
+    {
+      "id": "rules-agent",
+      "name": "Agent",
+      "description": "AI agent efficiency and cost-reduction rules. These rules prevent context-bloat and redirect shell commands to native agent tools to reduce token costs by 30-50%.",
+      "tags": [
+        "agent"
+      ],
+      "technologies": [
+        "agent"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-ai-ml",
+      "name": "Ai-ml",
+      "description": "",
+      "tags": [
+        "vector"
+      ],
+      "technologies": [
+        "vector"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-aider",
+      "name": "Aider",
+      "description": "",
+      "tags": [
+        "aider"
+      ],
+      "technologies": [
+        "aider"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-alpinejs",
+      "name": "Alpine.js",
+      "description": "Alpine.js is a rugged, minimal tool for composing behavior directly in your markup. These rules govern reactive patterns, directive usage, and security best practices for AI-assisted Alpine.js development.",
+      "tags": [
+        "alpinejs"
+      ],
+      "technologies": [
+        "alpinejs"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-amp",
+      "name": "Amp",
+      "description": "",
+      "tags": [
+        "amp"
+      ],
+      "technologies": [
+        "amp"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-angular",
+      "name": "Angular",
+      "description": "Angular is a web development framework for building single-page applications. These rules govern component structure, dependency injection, and best practices for AI-assisted Angular development.",
+      "tags": [
+        "angular"
+      ],
+      "technologies": [
+        "angular"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-ansible",
+      "name": "Ansible",
+      "description": "Ansible is an IT automation tool that automates configuration management, application deployment, and intra-service orchestration. These rules govern playbook structure, module usage, and security for AI-assisted Ansible automation.",
+      "tags": [
+        "ansible"
+      ],
+      "technologies": [
+        "ansible"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-ant-design",
+      "name": "Ant Design",
+      "description": "Ant Design is a React UI framework that contains a set of high-quality components and demos for building rich, interactive user interfaces. These rules govern component usage, design system alignment, and accessibility for AI-assisted development.",
+      "tags": [
+        "ant-design"
+      ],
+      "technologies": [
+        "ant-design"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-anthropic",
+      "name": "Anthropic",
+      "description": "Strict safety and best-practice governance for AI agents working with Anthropic models and APIs. These rules block destructive operations and enforce modern security standards.",
+      "tags": [
+        "anthropic"
+      ],
+      "technologies": [
+        "anthropic"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-apache",
+      "name": "Apache",
+      "description": "The Apache HTTP Server is a widely-used web server software. These rules govern configuration best practices, security hardening, and module management for AI-assisted Apache server administration.",
+      "tags": [
+        "apache"
+      ],
+      "technologies": [
+        "apache"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-apollo",
+      "name": "Apollo",
+      "description": "Apollo GraphQL is a comprehensive platform for building a data graph with GraphQL. These rules govern schema design, query optimization, and client-side integration for AI-assisted Apollo development.",
+      "tags": [
+        "apollo"
+      ],
+      "technologies": [
+        "apollo"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-argocd",
+      "name": "ArgoCD",
+      "description": "Argo CD is a declarative, GitOps continuous delivery tool for Kubernetes. These rules govern application manifests, sync policies, and security best practices for AI-assisted Argo CD management.",
+      "tags": [
+        "argocd"
+      ],
+      "technologies": [
+        "argocd"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-astro",
+      "name": "Astro",
+      "description": "Astro is a modern web framework for building fast, content-focused websites. These rules govern component islands, static site generation, and performance optimization for AI-assisted Astro development.",
+      "tags": [
+        "astro"
+      ],
+      "technologies": [
+        "astro"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-aws",
+      "name": "AWS",
+      "description": "Amazon Web Services (AWS) is a comprehensive, evolving cloud computing platform. These rules govern IAM policies, resource provisioning, and security best practices for AI-assisted AWS infrastructure management.",
+      "tags": [
+        "aws"
+      ],
+      "technologies": [
+        "aws"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-azure",
+      "name": "Azure",
+      "description": "Microsoft Azure is a cloud computing service for building, testing, deploying, and managing applications. These rules govern resource management, security compliance, and best practices for AI-assisted Azure administration.",
+      "tags": [
+        "azure"
+      ],
+      "technologies": [
+        "azure"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-backend",
+      "name": "Backend",
+      "description": "",
+      "tags": [
+        "api"
+      ],
+      "technologies": [
+        "api"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-bash",
+      "name": "Bash",
+      "description": "Bash is a Unix shell and command language. These rules govern script structure, error handling, and security best practices for AI-assisted Bash scripting.",
+      "tags": [
+        "bash"
+      ],
+      "technologies": [
+        "bash"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-bitbucket-actions",
+      "name": "Bitbucket-actions",
+      "description": "Bitbucket Pipelines/Actions is a CI/CD service built into Bitbucket. These rules govern pipeline configurations, step definitions, and security for AI-assisted Bitbucket automation.",
+      "tags": [
+        "bitbucket-actions"
+      ],
+      "technologies": [
+        "bitbucket-actions"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-bootstrap",
+      "name": "Bootstrap",
+      "description": "Bootstrap is a powerful, feature-packed frontend toolkit. These rules govern grid layout, component usage, and responsive design best practices for AI-assisted Bootstrap development.",
+      "tags": [
+        "bootstrap"
+      ],
+      "technologies": [
+        "bootstrap"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-boundary",
+      "name": "Boundary",
+      "description": "HashiCorp Boundary provides identity-aware, least-privileged access to infrastructure. These rules govern target definitions, session management, and security policies for AI-assisted Boundary administration.",
+      "tags": [
+        "boundary"
+      ],
+      "technologies": [
+        "boundary"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-bun",
+      "name": "Bun",
+      "description": "Bun is a fast, all-in-one JavaScript runtime. These rules govern package management, script execution, and performance optimization for AI-assisted Bun development.",
+      "tags": [
+        "bun"
+      ],
+      "technologies": [
+        "bun"
+      ],
+      "author": "sigmashakeinc",
+      "version": 6,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-c",
+      "name": "C",
+      "description": "C is a general-purpose, procedural computer programming language. These rules govern memory management, pointer usage, and security best practices for AI-assisted C development.",
+      "tags": [
+        "c"
+      ],
+      "technologies": [
+        "c"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-capacitor",
+      "name": "Capacitor",
+      "description": "Capacitor is an open-source native runtime for building Web Native apps. These rules govern plugin usage, native platform integration, and build processes for AI-assisted Capacitor development.",
+      "tags": [
+        "capacitor"
+      ],
+      "technologies": [
+        "capacitor"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-cassandra",
+      "name": "Cassandra",
+      "description": "Apache Cassandra is a free and open-source, distributed, wide-column store, NoSQL database management system. These rules govern data modeling, query optimization, and cluster configuration for AI-assisted Cassandra management.",
+      "tags": [
+        "cassandra"
+      ],
+      "technologies": [
+        "cassandra"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-catboost",
+      "name": "Catboost",
+      "description": "CatBoost is an open-source gradient boosting on decision trees library. These rules govern model training, hyperparameter tuning, and data preprocessing for AI-assisted CatBoost development.",
+      "tags": [
+        "catboost"
+      ],
+      "technologies": [
+        "catboost"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-chakra-ui",
+      "name": "Chakra UI",
+      "description": "Chakra UI is a simple, modular, and accessible component library for React. These rules govern theme customization, component usage, and accessibility for AI-assisted Chakra UI development.",
+      "tags": [
+        "chakra-ui"
+      ],
+      "technologies": [
+        "chakra-ui"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-chef",
+      "name": "Chef",
+      "description": "Chef is an infrastructure automation platform. These rules govern cookbook structure, recipe definitions, and security best practices for AI-assisted Chef automation.",
+      "tags": [
+        "chef"
+      ],
+      "technologies": [
+        "chef"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-chroma",
+      "name": "Chroma",
+      "description": "Chroma is an open-source embedding database. These rules govern collection management, embedding storage, and retrieval optimization for AI-assisted ChromaDB development.",
+      "tags": [
+        "chroma"
+      ],
+      "technologies": [
+        "chroma"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-cicd",
+      "name": "Cicd",
+      "description": "",
+      "tags": [
+        "github"
+      ],
+      "technologies": [
+        "github"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-circleci",
+      "name": "Circleci",
+      "description": "CircleCI is a modern continuous integration and delivery platform. These rules govern config.yml structure, job definitions, and security for AI-assisted CircleCI automation.",
+      "tags": [
+        "circleci"
+      ],
+      "technologies": [
+        "circleci"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-claude-cowork",
+      "name": "Claude Cowork",
+      "description": "Plain-English safe defaults for Claude Cowork (also searched as Cloud Cowork), Anthropic's computer-use desktop agent. The agent asks before risky actions (deleting folders, installing software, spending money, reading secrets, sending data out) and keeps you aware when it takes a screenshot or controls your mouse and keyboard. Built for non-technical users. Pairs with rules-everyday-safety.",
+      "tags": [
+        "agents",
+        "claudecowork",
+        "security"
+      ],
+      "technologies": [
+        "agents",
+        "claudecowork",
+        "security"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-claude-4.6",
+      "name": "Claude-4.6",
+      "description": "Governance rules designed to protect against agentic vulnerabilities in Claude 4.6 workflows. These rules prevent approval fatigue, context pollution loops, and common AI-driven security risks.",
+      "tags": [
+        "claude-4.6"
+      ],
+      "technologies": [
+        "claude-4.6"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-claude-code",
+      "name": "Claude-code",
+      "description": "Governance rules for the Claude Code CLI that protect against CVEs and security incidents. These rules block malicious hook execution, credential theft, and command injection bypasses.",
+      "tags": [
+        "agent",
+        "claude-code",
+        "claudecode"
+      ],
+      "technologies": [
+        "agent",
+        "claude-code",
+        "claudecode"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-claude-code-fixes",
+      "name": "Claude-code-fixes",
+      "description": "Guardrails that resolve common Claude Code pain points like infinite loops and accidental code deletion. These rules save API costs and protect codebases from autonomous mistakes.",
+      "tags": [
+        "claude-code"
+      ],
+      "technologies": [
+        "claude-code"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-claude-mythos",
+      "name": "Claude-mythos",
+      "description": "Advanced security hardening rules for sophisticated AI agent capabilities. These rules defend against memory exploitation, network egress threats, and Living off the Land abuse.",
+      "tags": [
+        "00-sensitive-paths",
+        "01-anti-concealment",
+        "02-network-egress",
+        "03-destructive-ops-hitl",
+        "04-custom-exploit-compilation",
+        "05-lotl-abuse",
+        "06-kernel-and-injection",
+        "07-advanced-memory-threats",
+        "08-advanced-network-threats"
+      ],
+      "technologies": [
+        "00-sensitive-paths",
+        "01-anti-concealment",
+        "02-network-egress",
+        "03-destructive-ops-hitl",
+        "04-custom-exploit-compilation",
+        "05-lotl-abuse",
+        "06-kernel-and-injection",
+        "07-advanced-memory-threats",
+        "08-advanced-network-threats"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-clojure",
+      "name": "Clojure",
+      "description": "Clojure is a dynamic, general-purpose functional programming language. These rules govern functional patterns, concurrency, and REPL-driven development for AI-assisted Clojure.",
+      "tags": [
+        "clojure"
+      ],
+      "technologies": [
+        "clojure"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-cloud",
+      "name": "Cloud",
+      "description": "",
+      "tags": [
+        "k8s",
+        "terraform"
+      ],
+      "technologies": [
+        "k8s",
+        "terraform"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-cloudflare",
+      "name": "Cloudflare",
+      "description": "Cloudflare is a global cloud platform providing security, performance, and reliability for web applications. These rules govern the configuration of Workers, WAF, and global traffic routing for AI agents.",
+      "tags": [
+        "cloudflare"
+      ],
+      "technologies": [
+        "cloudflare"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-cloudformation",
+      "name": "Cloudformation",
+      "description": "AWS CloudFormation is an Infrastructure as Code (IaC) service for provisioning and managing AWS resources using templates. These rules guide AI agents in defining, deploying, and managing complex AWS stacks and resource dependencies.",
+      "tags": [
+        "cloudformation"
+      ],
+      "technologies": [
+        "cloudformation"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-codex",
+      "name": "Codex",
+      "description": "",
+      "tags": [
+        "codex"
+      ],
+      "technologies": [
+        "codex"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-codex-desktop",
+      "name": "Codex Desktop",
+      "description": "Plain-English safe defaults for OpenAI Codex Desktop, the computer-use desktop agent. The agent asks before risky actions (deleting folders, installing software, spending money, reading secrets, sending data out) and keeps you aware when it takes a screenshot or controls your mouse and keyboard. Built for non-technical users. Pairs with rules-everyday-safety.",
+      "tags": [
+        "agents",
+        "codexdesktop",
+        "security"
+      ],
+      "technologies": [
+        "agents",
+        "codexdesktop",
+        "security"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-cohere",
+      "name": "Cohere",
+      "description": "Cohere provides enterprise-grade AI models for natural language processing, embeddings, and reranking. These rules govern the integration of Cohere's API for high-performance text generation and semantic search tasks.",
+      "tags": [
+        "cohere"
+      ],
+      "technologies": [
+        "cohere"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-common",
+      "name": "Common",
+      "description": "",
+      "tags": [
+        "bash",
+        "fs",
+        "mcp"
+      ],
+      "technologies": [
+        "bash",
+        "fs",
+        "mcp"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-compose-multiplatform",
+      "name": "Compose Multiplatform",
+      "description": "Compose Multiplatform is a declarative UI framework for sharing Kotlin-based UI code across Android, iOS, Desktop, and Web. These rules assist AI agents in building consistent, reactive cross-platform user interfaces.",
+      "tags": [
+        "compose-multiplatform"
+      ],
+      "technologies": [
+        "compose-multiplatform"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-consul",
+      "name": "Consul",
+      "description": "HashiCorp Consul is a service networking solution for service discovery, configuration, and segmentation. These rules govern service mesh implementation, health monitoring, and dynamic configuration for distributed AI systems.",
+      "tags": [
+        "consul"
+      ],
+      "technologies": [
+        "consul"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-cordova",
+      "name": "Cordova",
+      "description": "Apache Cordova is a mobile development framework for building cross-platform apps using web technologies. These rules assist AI agents in plugin management, build configurations, and native platform integration.",
+      "tags": [
+        "cordova"
+      ],
+      "technologies": [
+        "cordova"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-cosmosdb",
+      "name": "Cosmosdb",
+      "description": "Azure Cosmos DB is a globally distributed, multi-model NoSQL database service for high-performance applications. These rules govern database provisioning, data modeling, and consistency management for AI-driven Azure applications.",
+      "tags": [
+        "cosmosdb"
+      ],
+      "technologies": [
+        "cosmosdb"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-couchdb",
+      "name": "Couchdb",
+      "description": "Apache CouchDB is a document-oriented NoSQL database that uses JSON for storage and HTTP for its API. These rules guide AI agents in database replication, view creation, and conflict resolution using MVCC.",
+      "tags": [
+        "couchdb"
+      ],
+      "technologies": [
+        "couchdb"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-cpp",
+      "name": "Cpp",
+      "description": "C++ is a high-performance, systems-level programming language. These rules govern memory safety, RAII, modern standards (C++17/20/23), and performance optimization for AI-driven C++ projects.",
+      "tags": [
+        "cpp"
+      ],
+      "technologies": [
+        "cpp"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-crystal",
+      "name": "Crystal",
+      "description": "Crystal is a type-safe, compiled language with Ruby-like syntax designed for performance. These rules assist AI agents in type inference, concurrency using fibers, and high-performance systems development.",
+      "tags": [
+        "crystal"
+      ],
+      "technologies": [
+        "crystal"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-csharp",
+      "name": "Csharp",
+      "description": "C# is a multi-paradigm programming language for the .NET ecosystem. These rules govern the development of robust applications with emphasis on asynchronous programming, LINQ, and modern .NET standards.",
+      "tags": [
+        "cs"
+      ],
+      "technologies": [
+        "cs"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-cursor",
+      "name": "Cursor",
+      "description": "Cursor is an AI-powered code editor built on VS Code. These rules guide AI agents in leveraging Cursor's unique features, such as indexed symbols and context-aware code generation, for seamless human-AI collaboration.",
+      "tags": [
+        "cursor"
+      ],
+      "technologies": [
+        "cursor"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-cypress",
+      "name": "Cypress",
+      "description": "Cypress is a modern end-to-end testing framework for web applications. These rules govern the creation of robust integration and E2E tests, emphasizing best practices for assertions, network intercepting, and test isolation.",
+      "tags": [
+        "cypress"
+      ],
+      "technologies": [
+        "cypress"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-d",
+      "name": "D",
+      "description": "D is a systems programming language combining performance with expressive syntax. These rules assist AI agents in memory management, template metaprogramming, and concurrency using D's unique safety and efficiency features.",
+      "tags": [
+        "d"
+      ],
+      "technologies": [
+        "d"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-dart",
+      "name": "Dart",
+      "description": "Dart is a client-optimized language for fast apps on any platform, primarily used with Flutter. These rules govern sound null safety, performance optimization, and cross-platform application development.",
+      "tags": [
+        "dart"
+      ],
+      "technologies": [
+        "dart"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-datadog",
+      "name": "Datadog",
+      "description": "Datadog is a monitoring and security platform for cloud-scale applications. These rules govern the integration of Datadog's observability tools, including tracing, logging, and infrastructure monitoring for AI-driven systems.",
+      "tags": [
+        "datadog"
+      ],
+      "technologies": [
+        "datadog"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-deno",
+      "name": "Deno",
+      "description": "Deno is a modern, secure runtime for JavaScript and TypeScript built in Rust. These rules assist AI agents in module management, security permissions, and building high-performance server-side applications.",
+      "tags": [
+        "deno"
+      ],
+      "technologies": [
+        "deno"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-diffusers",
+      "name": "Diffusers",
+      "description": "Hugging Face Diffusers is a library for state-of-the-art pretrained diffusion models. These rules govern the configuration and optimization of diffusion pipelines for AI-driven creative and generative image/audio tasks.",
+      "tags": [
+        "diffusers"
+      ],
+      "technologies": [
+        "diffusers"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-docker",
+      "name": "Docker",
+      "description": "Docker is a platform for developing and running applications in containers. These rules guide AI agents in containerizing applications, managing Dockerfiles, and optimizing multi-stage builds and Docker Compose configurations.",
+      "tags": [
+        "docker"
+      ],
+      "technologies": [
+        "docker"
+      ],
+      "author": "sigmashakeinc",
+      "version": 8,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-docs",
+      "name": "Docs",
+      "description": "Google Docs, Microsoft Word, and Google Drive governance for AI assistants. These rules block public ('anyone with the link') sharing and require approval before an agent deletes a document or changes who can access it — the controls a non-technical user wants when an AI app is connected to their documents over MCP.",
+      "tags": [
+        "docs"
+      ],
+      "technologies": [
+        "docs"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [
+          "T1485",
+          "T1530"
+        ],
+        "tactics": [
+          "TA0009",
+          "TA0040"
+        ]
+      }
+    },
+    {
+      "id": "rules-drizzle",
+      "name": "Drizzle",
+      "description": "Drizzle ORM is a lightweight, type-safe TypeScript ORM with SQL-like syntax. These rules govern schema definition, migrations, and efficient database querying for modern TypeScript projects.",
+      "tags": [
+        "drizzle"
+      ],
+      "technologies": [
+        "drizzle"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-droneci",
+      "name": "Droneci",
+      "description": "Drone CI is a container-native continuous integration platform using YAML-based configuration. These rules govern the definition of pipelines, secret management, and automated testing in ephemeral CI environments.",
+      "tags": [
+        "droneci"
+      ],
+      "technologies": [
+        "droneci"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-dynamodb",
+      "name": "Dynamodb",
+      "description": "AWS DynamoDB is a fully managed NoSQL database service providing fast and predictable performance. These rules guide AI agents in schema design, partition key selection, and efficient querying for serverless applications.",
+      "tags": [
+        "dynamodb"
+      ],
+      "technologies": [
+        "dynamodb"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-electron",
+      "name": "Electron",
+      "description": "Electron is a framework for building cross-platform desktop applications using web technologies. These rules assist AI agents in multi-process architecture, secure IPC communication, and native API integration.",
+      "tags": [
+        "electron"
+      ],
+      "technologies": [
+        "electron"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-elixir",
+      "name": "Elixir",
+      "description": "Elixir is a functional language for building scalable applications on the Erlang VM (BEAM). These rules govern high-concurrency, fault-tolerant systems development using OTP and Phoenix.",
+      "tags": [
+        "elixir"
+      ],
+      "technologies": [
+        "elixir"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-elk",
+      "name": "ELK Stack",
+      "description": "The ELK Stack (Elasticsearch, Logstash, Kibana) is a toolset for log searching and visualization. These rules govern log aggregation, index management, and dashboard creation for observability and security analytics.",
+      "tags": [
+        "elk"
+      ],
+      "technologies": [
+        "elk"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-email",
+      "name": "Email",
+      "description": "Gmail and Microsoft Outlook governance for AI assistants. These rules keep an agent from sending, deleting, or auto-forwarding email on your behalf without a human in the loop — the controls a non-technical user wants when Claude Cowork or the Codex desktop app is connected to their mailbox over MCP.",
+      "tags": [
+        "email"
+      ],
+      "technologies": [
+        "email"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [
+          "T1070.008",
+          "T1114",
+          "T1114.003",
+          "T1485"
+        ],
+        "tactics": [
+          "TA0005",
+          "TA0009",
+          "TA0040"
+        ]
+      }
+    },
+    {
+      "id": "rules-erlang",
+      "name": "Erlang",
+      "description": "Erlang is a functional language used for massively scalable systems with high availability. These rules guide AI agents in process isolation, message passing, and hot code reloading within the OTP framework.",
+      "tags": [
+        "erlang"
+      ],
+      "technologies": [
+        "erlang"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-esbuild",
+      "name": "Esbuild",
+      "description": "esbuild is an extremely fast JavaScript bundler and minifier written in Go. These rules govern the configuration of high-performance build pipelines, code splitting, and optimization for modern web development.",
+      "tags": [
+        "esbuild"
+      ],
+      "technologies": [
+        "esbuild"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-everyday-safety",
+      "name": "Everyday Safety Basics",
+      "description": "Everyday safe defaults for anyone using an AI agent, written in plain English. The agent asks before risky actions (deleting folders, installing software, spending money, reading your secrets, sending your data out) and blocks the few things that can't be undone. Built for non-technical users; works with any AI agent on the ssg protocol.",
+      "tags": [
+        "agents",
+        "everyday",
+        "security"
+      ],
+      "technologies": [
+        "agents",
+        "everyday",
+        "security"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-firebase",
+      "name": "Firebase",
+      "description": "Firebase is a comprehensive application development platform by Google. These rules assist AI agents in real-time data synchronization, cloud functions, and security rule enforcement for mobile and web apps.",
+      "tags": [
+        "firebase"
+      ],
+      "technologies": [
+        "firebase"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-fluentd",
+      "name": "Fluentd",
+      "description": "Fluentd is an open-source data collector for a unified logging layer. These rules govern the configuration of log routing, filtering, and transformation for complex infrastructure observability.",
+      "tags": [
+        "fluentd"
+      ],
+      "technologies": [
+        "fluentd"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-flutter",
+      "name": "Flutter",
+      "description": "Flutter is Google's UI toolkit for building natively compiled applications from a single codebase. These rules govern widget management, state handling, and platform-specific interactions for AI-assisted development.",
+      "tags": [
+        "flutter"
+      ],
+      "technologies": [
+        "flutter"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-fluxcd",
+      "name": "FluxCD",
+      "description": "Flux is a set of continuous and progressive delivery solutions for Kubernetes that are open and extensible. These rules govern GitOps workflows, cluster synchronization, and deployment automation for AI agents.",
+      "tags": [
+        "fluxcd"
+      ],
+      "technologies": [
+        "fluxcd"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-free-subscription",
+      "name": "Free-subscription",
+      "description": "This ruleset provides basic protection against common developer 'footguns' and resource exhaustion for users on the free tier. These rules govern system safety, preventing accidental halts, freezes, or runaway processes.",
+      "tags": [
+        "fs",
+        "git",
+        "linux",
+        "macos",
+        "npm",
+        "os",
+        "pwsh",
+        "systemd"
+      ],
+      "technologies": [
+        "fs",
+        "git",
+        "linux",
+        "macos",
+        "npm",
+        "os",
+        "pwsh",
+        "systemd"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-frontend",
+      "name": "Frontend",
+      "description": "",
+      "tags": [
+        "react"
+      ],
+      "technologies": [
+        "react"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-fsharp",
+      "name": "Fsharp",
+      "description": "F# is a functional-first, general-purpose, strongly typed, multi-paradigm programming language. These rules govern F# development patterns, type safety, and idiomatic code generation for AI agents.",
+      "tags": [
+        "fsharp"
+      ],
+      "technologies": [
+        "fsharp"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-gcp",
+      "name": "GCP",
+      "description": "Google Cloud Platform (GCP) is a suite of cloud computing services that runs on the same infrastructure that Google uses internally. These rules govern resource management, authentication, and service deployment on GCP for AI agents.",
+      "tags": [
+        "gcp"
+      ],
+      "technologies": [
+        "gcp"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-gemini-3.1",
+      "name": "Gemini-3.1",
+      "description": "Gemini 3.1 is a high-performance multimodal model from Google optimized for tool execution and long-context reasoning. These rules govern tool hijacking mitigation and prompt injection prevention for Gemini 3.1 agents.",
+      "tags": [
+        "gemini-3.1"
+      ],
+      "technologies": [
+        "gemini-3.1"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-gemma-4",
+      "name": "Gemma-4",
+      "description": "Gemma 4 is a lightweight, state-of-the-art open model built from the same research and technology used to create Gemini. These rules govern sandbox escape prevention and recursive loop management for Gemma 4 agents.",
+      "tags": [
+        "gemma-4"
+      ],
+      "technologies": [
+        "gemma-4"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-git",
+      "name": "Git",
+      "description": "Git is a distributed version control system for tracking changes in source code during software development. These rules govern repository management, commit standards, and branching strategies for AI agents.",
+      "tags": [
+        "git"
+      ],
+      "technologies": [
+        "git"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-github-actions",
+      "name": "Github-actions",
+      "description": "GitHub Actions is a CI/CD platform that allows you to automate your build, test, and deployment pipeline. These rules govern workflow security, secret management, and action configuration for AI agents.",
+      "tags": [
+        "gha"
+      ],
+      "technologies": [
+        "gha"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-github-copilot",
+      "name": "Github-copilot",
+      "description": "GitHub Copilot is an AI-powered code completion tool that provides suggestions as you type. These rules govern Copilot configuration, telemetry settings, and safe interaction patterns for AI agents.",
+      "tags": [
+        "copilot"
+      ],
+      "technologies": [
+        "copilot"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-gitlab-ci",
+      "name": "Gitlab-ci",
+      "description": "GitLab CI/CD is a tool built into GitLab for software development using the continuous methodologies. These rules govern pipeline definitions, runner configurations, and secure deployment workflows for AI agents.",
+      "tags": [
+        "gitlab-ci"
+      ],
+      "technologies": [
+        "gitlab-ci"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-go",
+      "name": "Go",
+      "description": "Go is an open-source programming language that makes it easy to build simple, reliable, and efficient software. These rules govern Go development, concurrency patterns, and idiomatic code structure for AI agents.",
+      "tags": [
+        "go"
+      ],
+      "technologies": [
+        "go"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-gpt-5",
+      "name": "Gpt-5",
+      "description": "GPT-5 is a highly capable large language model designed for advanced reasoning and autonomous tool usage. These rules govern governance and guardrails against indirect prompt injection and unsandboxed execution for GPT-5 agents.",
+      "tags": [
+        "gpt-5"
+      ],
+      "technologies": [
+        "gpt-5"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-grafana",
+      "name": "Grafana",
+      "description": "Grafana is an open-source platform for query, visualization, alerting, and understanding of metrics. These rules govern dashboard creation, data source configuration, and alert management for AI agents.",
+      "tags": [
+        "grafana"
+      ],
+      "technologies": [
+        "grafana"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-graphql",
+      "name": "GraphQL",
+      "description": "GraphQL is a query language for APIs and a runtime for fulfilling those queries with your existing data. These rules govern schema design, query optimization, and secure API interaction for AI agents.",
+      "tags": [
+        "graphql"
+      ],
+      "technologies": [
+        "graphql"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-groovy",
+      "name": "Groovy",
+      "description": "Apache Groovy is a powerful, optionally typed and dynamic language with static-typing and static-compilation capabilities. These rules govern Groovy scripting, Jenkinsfile development, and dynamic code execution for AI agents.",
+      "tags": [
+        "groovy"
+      ],
+      "technologies": [
+        "groovy"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-grpc",
+      "name": "gRPC",
+      "description": "gRPC is a modern open-source high-performance Remote Procedure Call (RPC) framework that can run in any environment. These rules govern service definition, protocol buffer usage, and client-server interaction for AI agents.",
+      "tags": [
+        "grpc"
+      ],
+      "technologies": [
+        "grpc"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-haskell",
+      "name": "Haskell",
+      "description": "Haskell is an advanced, purely functional programming language with a strong static type system. These rules govern Haskell development, type safety, and purely functional idioms for AI agents.",
+      "tags": [
+        "haskell"
+      ],
+      "technologies": [
+        "haskell"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-htmx",
+      "name": "htmx",
+      "description": "htmx allows you to access AJAX, CSS Transitions, WebSockets and Server Sent Events directly in HTML, using attributes. These rules govern HTMX usage, attribute-driven interactivity, and secure server communication for AI agents.",
+      "tags": [
+        "htmx"
+      ],
+      "technologies": [
+        "htmx"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-huggingface",
+      "name": "Hugging Face",
+      "description": "Hugging Face is a platform for building, training, and deploying state-of-the-art machine learning models. These rules govern model hosting, dataset management, and API interaction on the Hugging Face Hub for AI agents.",
+      "tags": [
+        "huggingface"
+      ],
+      "technologies": [
+        "huggingface"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-ionic",
+      "name": "Ionic",
+      "description": "Ionic is an open-source mobile UI toolkit for building high-quality cross-platform apps for native iOS, Android, and the web. These rules govern Ionic/Capacitor development, UI patterns, and hybrid app architecture for AI agents.",
+      "tags": [
+        "ionic"
+      ],
+      "technologies": [
+        "ionic"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-java",
+      "name": "Java",
+      "description": "Java is a high-level, class-based, object-oriented programming language designed to have as few implementation dependencies as possible. These rules govern Java development, JVM tuning, and enterprise application patterns for AI agents.",
+      "tags": [
+        "java"
+      ],
+      "technologies": [
+        "java"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-javascript",
+      "name": "JavaScript",
+      "description": "JavaScript is a lightweight, interpreted, or just-in-time compiled programming language with first-class functions. These rules govern modern JavaScript development, ecosystem usage, and asynchronous patterns for AI agents.",
+      "tags": [
+        "js"
+      ],
+      "technologies": [
+        "js"
+      ],
+      "author": "sigmashakeinc",
+      "version": 7,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-jax",
+      "name": "Jax",
+      "description": "JAX is Autograd and XLA, brought together for high-performance numerical computing and machine learning research. These rules govern JAX development, array transformations, and device-accelerated computing for AI agents.",
+      "tags": [
+        "jax"
+      ],
+      "technologies": [
+        "jax"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-jenkins",
+      "name": "Jenkins",
+      "description": "Jenkins is an open-source automation server that helps automate the parts of software development related to building, testing, and deploying. These rules govern pipeline configuration, plugin management, and CI/CD security for AI agents.",
+      "tags": [
+        "jenkins"
+      ],
+      "technologies": [
+        "jenkins"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-jest",
+      "name": "Jest",
+      "description": "Jest is a delightful JavaScript Testing Framework with a focus on simplicity, working with projects using Babel, TypeScript, Node, React, and more. These rules govern unit testing, mocking strategies, and test coverage for AI agents.",
+      "tags": [
+        "jest"
+      ],
+      "technologies": [
+        "jest"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-jira",
+      "name": "Jira",
+      "description": "Jira and Atlassian governance for AI assistants. These rules require human approval before an agent deletes issues or makes bulk changes across many tickets, and keep an audit trail of every create/update/comment/transition — the controls a team wants when Claude Cowork or the Codex desktop app drives Jira over MCP.",
+      "tags": [
+        "jira"
+      ],
+      "technologies": [
+        "jira"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [
+          "T1485"
+        ],
+        "tactics": [
+          "TA0040"
+        ]
+      }
+    },
+    {
+      "id": "rules-julia",
+      "name": "Julia",
+      "description": "Julia is a high-level, high-performance, dynamic programming language for numerical computing. These rules govern Julia development, performance optimization, and scientific computing patterns for AI agents.",
+      "tags": [
+        "julia"
+      ],
+      "technologies": [
+        "julia"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-keras",
+      "name": "Keras",
+      "description": "Keras is a deep learning API written in Python, running on top of the machine learning platform TensorFlow. These rules govern Keras model building, training workflows, and high-level ML abstractions for AI agents.",
+      "tags": [
+        "keras"
+      ],
+      "technologies": [
+        "keras"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-kibana",
+      "name": "Kibana",
+      "description": "Kibana is an open-source data visualization dashboard for Elasticsearch, used for log and time-series analytics. These rules govern data exploration, log analysis, and visualization dashboard management for AI agents.",
+      "tags": [
+        "kibana"
+      ],
+      "technologies": [
+        "kibana"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-kotlin",
+      "name": "Kotlin",
+      "description": "Kotlin/Android security governance rules for AI coding agents. Blocks force non-null assertions that cause NPEs, SQL string interpolation, Java deserialization (RCE), command injection via Runtime.exec(), hardcoded credentials, unsafe unchecked casts, and cleartext HTTP in production.",
+      "tags": [
+        "kotlin"
+      ],
+      "technologies": [
+        "kotlin"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-kubernetes",
+      "name": "Kubernetes",
+      "description": "Kubernetes manifest governance rules for AI coding agents. Prevents privileged containers, root user execution, hardcoded secrets in env vars, wildcard RBAC, missing health probes, and untagged images — enforcing Kubernetes security best practices at the agent tool-call boundary.",
+      "tags": [
+        "k8s",
+        "kubernetes"
+      ],
+      "technologies": [
+        "k8s",
+        "kubernetes"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-langchain",
+      "name": "LangChain",
+      "description": "LangChain is a framework for building applications with LLMs through composable chains and agents. These rules govern LangChain configuration to prevent prompt injection, insecure tool use, and runaway inference costs.",
+      "tags": [
+        "langchain"
+      ],
+      "technologies": [
+        "langchain"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-lightgbm",
+      "name": "Lightgbm",
+      "description": "LightGBM is a high-performance gradient boosting framework for machine learning. These rules enforce best practices for model training, data handling, and hyperparameter optimization when agents interact with LightGBM.",
+      "tags": [
+        "lightgbm"
+      ],
+      "technologies": [
+        "lightgbm"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-lit",
+      "name": "Lit",
+      "description": "Lit is a library for building fast, lightweight web components. These rules govern the development of Lit components, ensuring proper lifecycle management, reactive property handling, and accessibility compliance.",
+      "tags": [
+        "lit"
+      ],
+      "technologies": [
+        "lit"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-llama-4",
+      "name": "Llama-4",
+      "description": "Llama 4 is Meta's next-generation large language model. These rules protect against architectural footguns like context poisoning and privilege escalation introduced by massive context windows and Mixture-of-Experts (MoE) routing.",
+      "tags": [
+        "llama-4"
+      ],
+      "technologies": [
+        "llama-4"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-llamaindex",
+      "name": "Llamaindex",
+      "description": "LlamaIndex is a data framework for LLM applications that connects custom data to LLMs. These rules ensure secure and efficient data indexing, retrieval, and synthesis patterns to prevent data leakage and suboptimal query performance.",
+      "tags": [
+        "llamaindex"
+      ],
+      "technologies": [
+        "llamaindex"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-llm",
+      "name": "LLM",
+      "description": "LLM and AI API governance rules for AI coding agents. Prevents API key exposure in source code, prompt injection via system prompts, runaway inference costs from uncapped max_tokens, PII leakage in LLM response logs, and unsafe temperature settings in production AI applications.",
+      "tags": [
+        "llm"
+      ],
+      "technologies": [
+        "llm"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-logstash",
+      "name": "Logstash",
+      "description": "Logstash is a server-side data processing pipeline that ingests, transforms, and sends data to various destinations. These rules govern Logstash configuration to prevent insecure input plugins, inefficient filter patterns, and sensitive data leakage.",
+      "tags": [
+        "logstash"
+      ],
+      "technologies": [
+        "logstash"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-lua",
+      "name": "Lua",
+      "description": "Lua is a powerful, efficient, lightweight, embeddable scripting language. These rules provide safety and best-practice governance for Lua scripting, focusing on secure integration within host applications and preventing common scripting errors.",
+      "tags": [
+        "lua"
+      ],
+      "technologies": [
+        "lua"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-macos",
+      "name": "Macos",
+      "description": "Comprehensive macOS security & safety governance for AI coding agents — 44 rules spanning all 11 SSG tool-use categories: destructive operations, privilege escalation, untrusted code execution, credential & secret access, network egress, supply chain, process & system control, version-control integrity, source & config integrity, sensitive data handling, and agent hygiene. Blocks SIP/Gatekeeper bypass, keychain & credential theft, reverse shells & data exfiltration, untrusted .pkg / Homebrew installs, LaunchDaemon/Agent persistence, entitlement weakening, PII collection (Messages/Photos/Contacts), and irreversible disk / Time Machine destruction. Each rule is mapped to MITRE ATT&CK.",
+      "tags": [
+        "macos"
+      ],
+      "technologies": [
+        "macos"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [
+          "T1005",
+          "T1021.004",
+          "T1041",
+          "T1055",
+          "T1059.004",
+          "T1195",
+          "T1195.001",
+          "T1222.002",
+          "T1485",
+          "T1490",
+          "T1539",
+          "T1542",
+          "T1543.001",
+          "T1543.004",
+          "T1546.004",
+          "T1548",
+          "T1548.004",
+          "T1552.001",
+          "T1553",
+          "T1553.001",
+          "T1555.001",
+          "T1562",
+          "T1562.001",
+          "T1562.004",
+          "T1565.001",
+          "T1574",
+          "T1601"
+        ],
+        "tactics": [
+          "TA0002",
+          "TA0003",
+          "TA0004",
+          "TA0005",
+          "TA0006",
+          "TA0008",
+          "TA0009",
+          "TA0010",
+          "TA0040",
+          "TA0042"
+        ]
+      }
+    },
+    {
+      "id": "rules-mariadb",
+      "name": "MariaDB",
+      "description": "MariaDB is a popular open-source relational database that is a community-developed fork of MySQL. These rules govern MariaDB interactions, preventing SQL injection, insecure connection settings, and unauthorized data access patterns.",
+      "tags": [
+        "mariadb"
+      ],
+      "technologies": [
+        "mariadb"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-matplotlib",
+      "name": "Matplotlib",
+      "description": "Matplotlib is a comprehensive library for creating static, animated, and interactive visualizations in Python. These rules ensure proper plot generation, resource management, and secure handling of data during visualization tasks.",
+      "tags": [
+        "matplotlib"
+      ],
+      "technologies": [
+        "matplotlib"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-maui",
+      "name": "Maui",
+      "description": ".NET MAUI is a framework for building native cross-platform apps with C# and XAML. These rules govern MAUI development to ensure secure cross-platform data storage, proper platform-specific API usage, and consistent UI/UX patterns.",
+      "tags": [
+        "maui"
+      ],
+      "technologies": [
+        "maui"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-mcp",
+      "name": "MCP",
+      "description": "Security, safety, and efficiency rules for AI agents calling SigmaShake MCP (Model Context Protocol) server tools. Blocks rule injection attacks, API key exposure in audit logs, accidental hub publishing, and token-wasting query patterns.",
+      "tags": [
+        "mcp"
+      ],
+      "technologies": [
+        "mcp"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-mikro-orm",
+      "name": "Mikro-orm",
+      "description": "MikroORM is a TypeScript ORM based on Data Mapper and Unit of Work patterns. These rules govern entity definitions, relation handling, and database operations to prevent N+1 queries and insecure data mutations.",
+      "tags": [
+        "mikro-orm"
+      ],
+      "technologies": [
+        "mikro-orm"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-milvus",
+      "name": "Milvus",
+      "description": "Milvus is an open-source vector database built for AI applications and vector similarity search. These rules ensure efficient indexing, secure access control, and optimized search performance when agents work with high-dimensional vector data.",
+      "tags": [
+        "milvus"
+      ],
+      "technologies": [
+        "milvus"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-mistral",
+      "name": "Mistral",
+      "description": "Mistral is a suite of high-performance LLMs developed by Mistral AI. These rules provide governance for applications using Mistral models, focusing on secure prompt engineering, efficient API usage, and adherence to safety guidelines.",
+      "tags": [
+        "mistral"
+      ],
+      "technologies": [
+        "mistral"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-moltbook",
+      "name": "Moltbook",
+      "description": "Moltbook governance rules — guards against API token breaches, agent-to-agent prompt injection via social posts, misconfigured Supabase credential exposure, and the risk of vibe-coded infrastructure with no security review.",
+      "tags": [
+        "moltbook"
+      ],
+      "technologies": [
+        "moltbook"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-mongodb",
+      "name": "MongoDB",
+      "description": "MongoDB is a source-available, cross-platform, document-oriented database program. These rules govern MongoDB operations to prevent insecure queries, misconfigured authentication, and accidental data exposure in NoSQL environments.",
+      "tags": [
+        "mongodb"
+      ],
+      "technologies": [
+        "mongodb"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-mongoose",
+      "name": "Mongoose",
+      "description": "Mongoose is a JavaScript object modeling tool designed to work in an asynchronous environment for MongoDB. These rules ensure proper schema validation, secure middleware usage, and efficient query patterns in Node.js applications using Mongoose.",
+      "tags": [
+        "mongoose"
+      ],
+      "technologies": [
+        "mongoose"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-mui",
+      "name": "MUI",
+      "description": "Material UI (MUI) is a comprehensive suite of UI tools to help you ship new features faster. These rules govern the use of MUI components, ensuring consistent styling, proper theme usage, and accessible UI patterns.",
+      "tags": [
+        "mui"
+      ],
+      "technologies": [
+        "mui"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-mysql",
+      "name": "MySQL",
+      "description": "MySQL is an open-source relational database management system. These rules provide governance for MySQL interactions, focusing on SQL injection prevention, secure credential management, and optimized database schema design.",
+      "tags": [
+        "mysql"
+      ],
+      "technologies": [
+        "mysql"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-neo4j",
+      "name": "Neo4j",
+      "description": "Neo4j is a graph database management system. These rules govern Cypher query generation and graph operations to prevent insecure traversals, unauthorized data access, and performance-heavy graph queries.",
+      "tags": [
+        "neo4j"
+      ],
+      "technologies": [
+        "neo4j"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-newrelic",
+      "name": "Newrelic",
+      "description": "New Relic is an observability platform that helps engineers monitor, debug, and improve their entire stack. These rules ensure proper instrumentation, secure handling of telemetry data, and efficient alert configuration when agents interact with New Relic.",
+      "tags": [
+        "newrelic"
+      ],
+      "technologies": [
+        "newrelic"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-nextjs",
+      "name": "Next.js",
+      "description": "Next.js is a React framework for building full-stack web applications. These rules govern Next.js development, focusing on secure Server Side Rendering (SSR), proper API route implementation, and efficient static site generation patterns.",
+      "tags": [
+        "nextjs"
+      ],
+      "technologies": [
+        "nextjs"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-nginx",
+      "name": "Nginx",
+      "description": "Nginx is a high-performance web server and reverse proxy. These rules govern Nginx configuration to prevent insecure SSL/TLS settings, misconfigured proxy headers, and unauthorized directory listing.",
+      "tags": [
+        "nginx"
+      ],
+      "technologies": [
+        "nginx"
+      ],
+      "author": "sigmashakeinc",
+      "version": 5,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-nim",
+      "name": "Nim",
+      "description": "Nim is a statically typed, imperative programming language that compiles to C, C++, or JavaScript. These rules provide safety and best-practice governance for Nim development, focusing on memory safety and secure systems programming.",
+      "tags": [
+        "nim"
+      ],
+      "technologies": [
+        "nim"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-nodejs",
+      "name": "Node.js",
+      "description": "Node.js is an open-source, cross-platform, JavaScript runtime environment. These rules govern Node.js application development, preventing common vulnerabilities like command injection, insecure file system access, and improper error handling.",
+      "tags": [
+        "nodejs"
+      ],
+      "technologies": [
+        "nodejs"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-nomad",
+      "name": "Nomad",
+      "description": "Nomad is a highly flexible workload orchestrator that enables an organization to easily deploy and manage any containerized or legacy application. These rules govern Nomad job specifications to ensure secure task execution, proper resource allocation, and adherence to orchestration best practices.",
+      "tags": [
+        "nomad"
+      ],
+      "technologies": [
+        "nomad"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-npm",
+      "name": "npm",
+      "description": "npm is the default package manager for Node.js, enabling developers to share and reuse code. These rules govern dependency management, script execution, and secure package publishing for AI agents.",
+      "tags": [
+        "npm"
+      ],
+      "technologies": [
+        "npm"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-numpy",
+      "name": "Numpy",
+      "description": "NumPy is a fundamental library for scientific computing in Python, providing support for large, multi-dimensional arrays and matrices. These rules govern high-performance numerical operations, memory management, and data manipulation.",
+      "tags": [
+        "numpy"
+      ],
+      "technologies": [
+        "numpy"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-nuxtjs",
+      "name": "Nuxt.js",
+      "description": "Nuxt.js is an open-source framework based on Vue.js for creating modern web applications. These rules govern server-side rendering, directory structure, and component lifecycle management.",
+      "tags": [
+        "nuxtjs"
+      ],
+      "technologies": [
+        "nuxtjs"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-ocaml",
+      "name": "Ocaml",
+      "description": "OCaml is a general-purpose, industrial-strength functional programming language with an emphasis on expressiveness and safety. These rules govern type-safe development, module systems, and functional programming patterns.",
+      "tags": [
+        "ocaml"
+      ],
+      "technologies": [
+        "ocaml"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-openai-codex",
+      "name": "Openai-codex",
+      "description": "OpenAI Codex is an artificial intelligence model that parses natural language and generates code in response. These rules govern prompt engineering, code generation quality, and secure API integration.",
+      "tags": [
+        "codex"
+      ],
+      "technologies": [
+        "codex"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-openclaw",
+      "name": "Openclaw",
+      "description": "OpenClaw is an autonomous AI agent framework designed for local orchestration and system interaction. These rules govern security boundaries, preventing remote code execution, sandbox escapes, and malicious skill execution.",
+      "tags": [
+        "openclaw"
+      ],
+      "technologies": [
+        "openclaw"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-openhands",
+      "name": "Openhands",
+      "description": "",
+      "tags": [
+        "openhands"
+      ],
+      "technologies": [
+        "openhands"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-pandas",
+      "name": "pandas",
+      "description": "pandas is a powerful data analysis and manipulation library for Python. These rules govern data frame operations, indexing strategies, and efficient statistical analysis of structured data.",
+      "tags": [
+        "pandas"
+      ],
+      "technologies": [
+        "pandas"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-parcel",
+      "name": "Parcel",
+      "description": "Parcel is a zero-configuration web application bundler that simplifies the build process. These rules govern asset management, build pipeline automation, and development server security.",
+      "tags": [
+        "parcel"
+      ],
+      "technologies": [
+        "parcel"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-perl",
+      "name": "Perl",
+      "description": "Perl is a highly capable, feature-rich programming language with over 30 years of development. These rules govern script execution, regular expression usage, and system administration tasks.",
+      "tags": [
+        "perl"
+      ],
+      "technologies": [
+        "perl"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-php",
+      "name": "Php",
+      "description": "PHP is a popular general-purpose scripting language that is especially suited to web development. These rules govern server-side logic, database interactions, and modern secure coding practices.",
+      "tags": [
+        "php"
+      ],
+      "technologies": [
+        "php"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-pinecone",
+      "name": "Pinecone",
+      "description": "Pinecone is a managed vector database designed for high-performance machine learning applications. These rules govern vector indexing, similarity search, and efficient data retrieval for AI-driven systems.",
+      "tags": [
+        "pinecone"
+      ],
+      "technologies": [
+        "pinecone"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-pip",
+      "name": "Pip",
+      "description": "pip is the standard package installer for Python, used to install and manage software packages. These rules govern environment isolation, dependency resolution, and secure package installation.",
+      "tags": [
+        "pip"
+      ],
+      "technologies": [
+        "pip"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-plandex",
+      "name": "Plandex",
+      "description": "",
+      "tags": [
+        "plandex"
+      ],
+      "technologies": [
+        "plandex"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-playwright",
+      "name": "Playwright",
+      "description": "Playwright is a framework for Web testing and automation that allows testing across all modern rendering engines. These rules govern browser automation, end-to-end testing, and cross-browser compatibility.",
+      "tags": [
+        "playwright"
+      ],
+      "technologies": [
+        "playwright"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-pnpm",
+      "name": "pnpm",
+      "description": "pnpm is a fast, disk space efficient package manager for JavaScript that uses a content-addressable filesystem. These rules govern strict dependency management and monorepo optimization.",
+      "tags": [
+        "pnpm"
+      ],
+      "technologies": [
+        "pnpm"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-postgresql",
+      "name": "PostgreSQL",
+      "description": "PostgreSQL is a powerful, open-source object-relational database system with a strong reputation for reliability and data integrity. These rules govern SQL optimization, schema design, and ACID-compliant data management.",
+      "tags": [
+        "postgresql"
+      ],
+      "technologies": [
+        "postgresql"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-prisma",
+      "name": "Prisma",
+      "description": "Prisma is a next-generation ORM that helps developers build faster and make fewer errors. These rules govern database modeling, migrations, and type-safe query generation for Node.js and TypeScript.",
+      "tags": [
+        "prisma"
+      ],
+      "technologies": [
+        "prisma"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-privacy",
+      "name": "Privacy",
+      "description": "Privacy rules provide a foundation for data protection and user confidentiality. These rules govern the handling of sensitive information and ensure compliance with global privacy standards.",
+      "tags": [
+        "privacy"
+      ],
+      "technologies": [
+        "privacy"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-privacy-linux",
+      "name": "Privacy-linux",
+      "description": "Privacy rules for Linux focus on system hardening and secure configuration of the Linux kernel and userland. These rules govern user data protection, permission management, and system auditing in Linux environments.",
+      "tags": [
+        "linux"
+      ],
+      "technologies": [
+        "linux"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-privacy-macos",
+      "name": "Privacy-macos",
+      "description": "Privacy rules for macOS address the specific security features and data protection mechanisms of Apple's operating system. These rules govern application permissions, system security settings, and hardware-level privacy controls.",
+      "tags": [
+        "macos"
+      ],
+      "technologies": [
+        "macos"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-privacy-windows",
+      "name": "Privacy-windows",
+      "description": "Privacy rules for Windows manage telemetry, system permissions, and secure configuration for Microsoft's operating system. These rules govern data collection settings, user privacy controls, and secure OS environment management.",
+      "tags": [
+        "windows"
+      ],
+      "technologies": [
+        "windows"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-prolog",
+      "name": "Prolog",
+      "description": "Prolog is a logic programming language associated with artificial intelligence and computational linguistics. These rules govern declarative logic, pattern matching, and the development of rule-based expert systems.",
+      "tags": [
+        "prolog"
+      ],
+      "technologies": [
+        "prolog"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-prometheus",
+      "name": "Prometheus",
+      "description": "Prometheus is an open-source monitoring and alerting toolkit originally built at SoundCloud. These rules govern metrics collection, PromQL query optimization, and system observability for AI agents.",
+      "tags": [
+        "prometheus"
+      ],
+      "technologies": [
+        "prometheus"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-pulumi",
+      "name": "Pulumi",
+      "description": "Pulumi is an infrastructure as code platform that allows you to use familiar programming languages to manage cloud resources. These rules govern resource provisioning, state management, and infrastructure automation.",
+      "tags": [
+        "pulumi"
+      ],
+      "technologies": [
+        "pulumi"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-puppet",
+      "name": "Puppet",
+      "description": "Puppet is an open-source software configuration management tool that automates infrastructure management. These rules govern system state enforcement, automated configuration, and infrastructure scalability.",
+      "tags": [
+        "puppet"
+      ],
+      "technologies": [
+        "puppet"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-puppeteer",
+      "name": "Puppeteer",
+      "description": "Puppeteer is a Node library which provides a high-level API to control Chrome or Chromium over the DevTools Protocol. These rules govern headless browser automation, web scraping, and automated UI testing.",
+      "tags": [
+        "puppeteer"
+      ],
+      "technologies": [
+        "puppeteer"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-python",
+      "name": "Python",
+      "description": "Python is an interpreted, high-level, general-purpose programming language known for its readability. These rules govern idiomatic coding practices, environment management, and core library usage.",
+      "tags": [
+        "python"
+      ],
+      "technologies": [
+        "python"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-pytorch",
+      "name": "PyTorch",
+      "description": "PyTorch is an open-source machine learning library based on the Torch library. These rules govern tensor computation, deep learning model architecture, and GPU-accelerated training.",
+      "tags": [
+        "pytorch"
+      ],
+      "technologies": [
+        "pytorch"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-qdrant",
+      "name": "Qdrant",
+      "description": "Qdrant is a vector similarity search engine that provides a production-ready service with a convenient API. These rules govern vector storage, collection management, and high-performance neural search.",
+      "tags": [
+        "qdrant"
+      ],
+      "technologies": [
+        "qdrant"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-qt",
+      "name": "Qt",
+      "description": "Qt is a cross-platform application development framework for creating graphical user interfaces and cross-platform applications. These rules govern GUI design, signal-slot communication, and C++ application structure.",
+      "tags": [
+        "qt"
+      ],
+      "technologies": [
+        "qt"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-qwik",
+      "name": "Qwik",
+      "description": "Qwik is a web framework designed for building instant-loading applications with a focus on resumability. These rules govern performance optimizations and idiomatic component design for AI-assisted Qwik development.",
+      "tags": [
+        "qwik"
+      ],
+      "technologies": [
+        "qwik"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-r",
+      "name": "R",
+      "description": "R is a programming language and environment for statistical computing and graphics. These rules govern data analysis workflows, package management, and statistical modeling best practices for AI agents.",
+      "tags": [
+        "r"
+      ],
+      "technologies": [
+        "r"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-radix-ui",
+      "name": "Radix UI",
+      "description": "Radix UI is an open-source library of unstyled, accessible UI primitives for building design systems. These rules govern accessible component implementation and integration patterns for AI-assisted frontend development.",
+      "tags": [
+        "radix-ui"
+      ],
+      "technologies": [
+        "radix-ui"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-react",
+      "name": "React",
+      "description": "React is a JavaScript library for building user interfaces based on components. These rules govern hook usage, state management, and component lifecycle best practices for AI agents.",
+      "tags": [
+        "react"
+      ],
+      "technologies": [
+        "react"
+      ],
+      "author": "sigmashakeinc",
+      "version": 6,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-react-native",
+      "name": "React Native",
+      "description": "React Native is a framework for building native mobile applications using React. These rules govern mobile-specific patterns, bridge interactions, and cross-platform UI development for AI-assisted mobile engineering.",
+      "tags": [
+        "react-native"
+      ],
+      "technologies": [
+        "react-native"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-redis",
+      "name": "Redis",
+      "description": "Redis is an in-memory data structure store used as a database, cache, and message broker. These rules govern efficient data modeling, command usage, and performance tuning for AI agents interacting with Redis.",
+      "tags": [
+        "redis"
+      ],
+      "technologies": [
+        "redis"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-relay",
+      "name": "Relay",
+      "description": "Relay is a production-ready GraphQL client for React designed for performance and scalability. These rules govern fragment-driven development and efficient data fetching patterns for AI-assisted Relay integration.",
+      "tags": [
+        "relay"
+      ],
+      "technologies": [
+        "relay"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-remix",
+      "name": "Remix",
+      "description": "Remix is a full-stack web framework focused on Web Standards and modern user experiences. These rules govern loader/action patterns, routing, and progressive enhancement best practices for AI agents.",
+      "tags": [
+        "remix"
+      ],
+      "technologies": [
+        "remix"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-rollup",
+      "name": "Rollup",
+      "description": "Rollup is a module bundler for JavaScript that compiles small pieces of code into something larger and more complex. These rules govern plugin configuration and efficient bundling strategies for AI-assisted build processes.",
+      "tags": [
+        "rollup"
+      ],
+      "technologies": [
+        "rollup"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-rspack",
+      "name": "Rspack",
+      "description": "Rspack is a high-performance JavaScript bundler written in Rust, compatible with the webpack ecosystem. These rules govern build optimizations and migration patterns for AI-assisted RSPack configuration.",
+      "tags": [
+        "rspack"
+      ],
+      "technologies": [
+        "rspack"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-ruby",
+      "name": "Ruby",
+      "description": "Ruby is a dynamic, open-source programming language with a focus on simplicity and productivity. These rules govern idiomatic Ruby patterns and Rails integration best practices for AI agents.",
+      "tags": [
+        "ruby"
+      ],
+      "technologies": [
+        "ruby"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-rust",
+      "name": "Rust",
+      "description": "Rust is a systems programming language focused on safety, speed, and concurrency. These rules govern memory management, ownership patterns, and idiomatic Rust development for AI agents — including filesystem-safety lessons learned from the Canonical/Zellic audit of rust-coreutils (CVE-2026-35338..35381).",
+      "tags": [
+        "rust"
+      ],
+      "technologies": [
+        "rust"
+      ],
+      "author": "sigmashakeinc",
+      "version": 8,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-saltstack",
+      "name": "Saltstack",
+      "description": "SaltStack is an IT automation and configuration management tool. These rules govern state management, orchestration, and infrastructure-as-code patterns for AI-assisted system administration.",
+      "tags": [
+        "saltstack"
+      ],
+      "technologies": [
+        "saltstack"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-scala",
+      "name": "Scala",
+      "description": "Scala is a high-level language that combines object-oriented and functional programming. These rules govern type-safe development and functional programming patterns for AI-assisted Scala engineering.",
+      "tags": [
+        "scala"
+      ],
+      "technologies": [
+        "scala"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-scikit-learn",
+      "name": "scikit-learn",
+      "description": "scikit-learn is a Python library for machine learning providing simple and efficient tools for data analysis. These rules govern model selection, feature engineering, and pipeline construction for AI-assisted machine learning.",
+      "tags": [
+        "scikit-learn"
+      ],
+      "technologies": [
+        "scikit-learn"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-scipy",
+      "name": "Scipy",
+      "description": "SciPy is a Python-based ecosystem of open-source software for mathematics, science, and engineering. These rules govern numerical integration, optimization, and scientific computing best practices for AI agents.",
+      "tags": [
+        "scipy"
+      ],
+      "technologies": [
+        "scipy"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-seaborn",
+      "name": "Seaborn",
+      "description": "Seaborn is a Python data visualization library based on matplotlib that provides a high-level interface for drawing attractive statistical graphics. These rules govern idiomatic visualization patterns and statistical plotting for AI agents.",
+      "tags": [
+        "seaborn"
+      ],
+      "technologies": [
+        "seaborn"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-secrets",
+      "name": "Secrets",
+      "description": "These rules govern the management, protection, and handling of sensitive information such as API keys and credentials. They ensure AI agents maintain high security standards and prevent accidental exposure of secrets.",
+      "tags": [
+        "fs"
+      ],
+      "technologies": [
+        "fs"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-security",
+      "name": "Security",
+      "description": "These rules govern general security best practices, vulnerability prevention, and secure coding standards. They provide a framework for AI agents to develop and maintain secure software systems.",
+      "tags": [
+        "security"
+      ],
+      "technologies": [
+        "security"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-sequelize",
+      "name": "Sequelize",
+      "description": "Sequelize is a promise-based Node.js ORM for various SQL databases. These rules govern data modeling, associations, and query optimization for AI-assisted database interactions.",
+      "tags": [
+        "sequelize"
+      ],
+      "technologies": [
+        "sequelize"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-sheets",
+      "name": "Sheets",
+      "description": "Google Sheets and Microsoft Excel governance for AI assistants. These rules block spreadsheet formulas that exfiltrate data to external URLs (IMPORTXML / IMPORTDATA / IMPORTRANGE / WEBSERVICE) and require approval before an agent deletes a sheet or clears cells — the controls a non-technical user wants when an AI app is connected to their spreadsheets over MCP.",
+      "tags": [
+        "sheets"
+      ],
+      "technologies": [
+        "sheets"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [
+          "T1485",
+          "T1567"
+        ],
+        "tactics": [
+          "TA0010",
+          "TA0040"
+        ]
+      }
+    },
+    {
+      "id": "rules-slack",
+      "name": "Slack",
+      "description": "Slack governance for AI assistants. These rules require human approval before an agent posts a message or pings a whole channel (@channel / @here / @everyone) and keep an audit trail of channel-history reads — the controls a non-technical user wants when an AI app is connected to their Slack over MCP.",
+      "tags": [
+        "slack"
+      ],
+      "technologies": [
+        "slack"
+      ],
+      "author": "sigmashakeinc",
+      "version": 1,
+      "attack": {
+        "techniques": [
+          "T1213",
+          "T1567"
+        ],
+        "tactics": [
+          "TA0009",
+          "TA0010"
+        ]
+      }
+    },
+    {
+      "id": "rules-solidity",
+      "name": "Solidity",
+      "description": "Solidity is an object-oriented, high-level language for implementing smart contracts on blockchain platforms. These rules govern security patterns and idiomatic contract development for AI-assisted blockchain engineering.",
+      "tags": [
+        "solidity"
+      ],
+      "technologies": [
+        "solidity"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-solidjs",
+      "name": "SolidJS",
+      "description": "SolidJS is a declarative JavaScript library for building user interfaces with a focus on fine-grained reactivity. These rules govern reactive patterns and efficient component design for AI-assisted SolidJS development.",
+      "tags": [
+        "solidjs"
+      ],
+      "technologies": [
+        "solidjs"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-spinnaker",
+      "name": "Spinnaker",
+      "description": "Spinnaker is an open-source, multi-cloud continuous delivery platform. These rules govern pipeline orchestration and deployment strategies for AI-assisted cloud operations.",
+      "tags": [
+        "spinnaker"
+      ],
+      "technologies": [
+        "spinnaker"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-splunk",
+      "name": "Splunk",
+      "description": "Splunk is a platform for searching, monitoring, and analyzing machine-generated big data. These rules govern query optimization (SPL) and dashboarding best practices for AI-assisted data analysis.",
+      "tags": [
+        "splunk"
+      ],
+      "technologies": [
+        "splunk"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-sql",
+      "name": "SQL",
+      "description": "SQL is the standard language for relational database management. These rules govern query design, indexing strategies, and relational data modeling for AI-assisted database management.",
+      "tags": [
+        "sql"
+      ],
+      "technologies": [
+        "sql"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-sqlite",
+      "name": "Sqlite",
+      "description": "SQLite is a lightweight, disk-based database engine. These rules govern efficient embedded database usage and SQL optimization for AI agents.",
+      "tags": [
+        "sqlite"
+      ],
+      "technologies": [
+        "sqlite"
+      ],
+      "author": "sigmashakeinc",
+      "version": 6,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-storybook",
+      "name": "Storybook",
+      "description": "Storybook is a frontend workshop for building UI components in isolation. These rules govern component documentation and testing patterns for AI-assisted UI development.",
+      "tags": [
+        "storybook"
+      ],
+      "technologies": [
+        "storybook"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-supabase",
+      "name": "Supabase",
+      "description": "Supabase is an open-source Firebase alternative providing a suite of backend tools. These rules govern database configuration, authentication, and real-time integration for AI-assisted application development.",
+      "tags": [
+        "supabase"
+      ],
+      "technologies": [
+        "supabase"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-svelte",
+      "name": "Svelte",
+      "description": "Svelte is a framework that compiles UI components into highly efficient imperative code. These rules govern store management and idiomatic Svelte patterns for AI-assisted development.",
+      "tags": [
+        "svelte"
+      ],
+      "technologies": [
+        "svelte"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-swift",
+      "name": "Swift",
+      "description": "Swift is a powerful and intuitive programming language for Apple platforms. These rules govern idiomatic Swift patterns and app architecture best practices for AI agents.",
+      "tags": [
+        "swift"
+      ],
+      "technologies": [
+        "swift"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-tailwindcss",
+      "name": "Tailwind CSS",
+      "description": "Tailwind CSS is a utility-first CSS framework for rapid UI development. These rules govern dynamic class construction safety, configuration best practices, and purging optimization for AI agents.",
+      "tags": [
+        "tailwindcss"
+      ],
+      "technologies": [
+        "tailwindcss"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-tauri",
+      "name": "Tauri",
+      "description": "Tauri is a framework for building small, fast, and secure desktop applications with web technologies and Rust. These rules govern security isolation, IPC communication, and system capability management for AI agents.",
+      "tags": [
+        "tauri"
+      ],
+      "technologies": [
+        "tauri"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-tekton",
+      "name": "Tekton",
+      "description": "Tekton is a powerful and flexible open-source framework for creating CI/CD systems on Kubernetes. These rules govern pipeline security, task definition safety, and resource management for AI agents.",
+      "tags": [
+        "tekton"
+      ],
+      "technologies": [
+        "tekton"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-tensorflow",
+      "name": "TensorFlow",
+      "description": "TensorFlow is a comprehensive open-source platform for machine learning and artificial intelligence. These rules govern model loading safety, computational resource management, and API best practices for AI agents.",
+      "tags": [
+        "tensorflow"
+      ],
+      "technologies": [
+        "tensorflow"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-terraform",
+      "name": "Terraform",
+      "description": "Terraform is an infrastructure as code tool for building, changing, and versioning infrastructure safely and efficiently. These rules govern security configurations, credential safety, and infrastructure best practices for AI agents.",
+      "tags": [
+        "terraform",
+        "tf"
+      ],
+      "technologies": [
+        "terraform",
+        "tf"
+      ],
+      "author": "sigmashakeinc",
+      "version": 2,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-testing",
+      "name": "Testing",
+      "description": "A collection of general testing rules applicable across various frameworks and languages. These rules govern test suite reliability, blocking focused tests, and ensuring assertion integrity for AI agents.",
+      "tags": [
+        "test"
+      ],
+      "technologies": [
+        "test"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-transformers",
+      "name": "Transformers",
+      "description": "Transformers provides state-of-the-art machine learning models for natural language processing, computer vision, and audio. These rules govern model loading safety, tokenizer usage, and resource management for AI agents.",
+      "tags": [
+        "transformers"
+      ],
+      "technologies": [
+        "transformers"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-travisci",
+      "name": "Travisci",
+      "description": "Travis CI is a continuous integration service used to build and test software projects hosted on GitHub and Bitbucket. These rules govern build configuration security and secret handling for AI agents.",
+      "tags": [
+        "travisci"
+      ],
+      "technologies": [
+        "travisci"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-trpc",
+      "name": "tRPC",
+      "description": "tRPC is a framework for building end-to-end typesafe APIs without code generation. These rules govern procedure definition safety, input validation, and API best practices for AI agents.",
+      "tags": [
+        "trpc"
+      ],
+      "technologies": [
+        "trpc"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-tsup",
+      "name": "Tsup",
+      "description": "tsup is a zero-config TypeScript bundler powered by esbuild. These rules govern build configuration safety and bundle optimization best practices for AI agents.",
+      "tags": [
+        "tsup"
+      ],
+      "technologies": [
+        "tsup"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-typeorm",
+      "name": "Typeorm",
+      "description": "TypeORM is an ORM that can run in NodeJS, Browser, and other platforms, supporting TypeScript and JavaScript. These rules govern query safety, migration integrity, and relationship best practices for AI agents.",
+      "tags": [
+        "typeorm"
+      ],
+      "technologies": [
+        "typeorm"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-typescript",
+      "name": "TypeScript",
+      "description": "TypeScript is a strongly typed programming language that builds on JavaScript. These rules govern type safety, vulnerability prevention, and idiomatic coding patterns for AI agents.",
+      "tags": [
+        "ts"
+      ],
+      "technologies": [
+        "ts"
+      ],
+      "author": "sigmashakeinc",
+      "version": 7,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-ubuntu",
+      "name": "Ubuntu",
+      "description": "Ubuntu is a popular Linux distribution based on Debian. These rules govern system security, administrative safety, and configuration best practices for AI agents.",
+      "tags": [
+        "ubuntu"
+      ],
+      "technologies": [
+        "ubuntu"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-vagrant",
+      "name": "Vagrant",
+      "description": "Vagrant is a tool for building and managing virtual machine environments in a single workflow. These rules govern VM configuration safety and provisioning best practices for AI agents.",
+      "tags": [
+        "vagrant"
+      ],
+      "technologies": [
+        "vagrant"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-vault",
+      "name": "Vault",
+      "description": "HashiCorp Vault is a tool for secrets management, encryption as a service, and privileged access management. These rules govern secret access, policy definitions, and token safety for AI agents.",
+      "tags": [
+        "vault"
+      ],
+      "technologies": [
+        "vault"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-vertexai",
+      "name": "Vertexai",
+      "description": "Vertex AI is Google Cloud's unified machine learning platform. These rules govern API usage safety, resource provisioning, and model deployment best practices for AI agents.",
+      "tags": [
+        "vertexai"
+      ],
+      "technologies": [
+        "vertexai"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-vite",
+      "name": "Vite",
+      "description": "Vite is a frontend build tool that provides a fast and modern development experience. These rules govern dev server security and build optimization best practices for AI agents.",
+      "tags": [
+        "vite"
+      ],
+      "technologies": [
+        "vite"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-vitest",
+      "name": "Vitest",
+      "description": "Vitest is a Vite-native unit test framework. These rules govern test suite reliability, hook usage, and best practices for AI agents.",
+      "tags": [
+        "vitest"
+      ],
+      "technologies": [
+        "vitest"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-vlang",
+      "name": "Vlang",
+      "description": "V is a statically typed compiled programming language designed for building maintainable software. These rules govern memory safety, syntax idioms, and compiler safety for AI agents.",
+      "tags": [
+        "vlang"
+      ],
+      "technologies": [
+        "vlang"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-vue",
+      "name": "Vue.js",
+      "description": "Vue.js is a progressive JavaScript framework for building user interfaces. These rules govern component structure, reactivity safety, and security best practices for AI agents.",
+      "tags": [
+        "vue"
+      ],
+      "technologies": [
+        "vue"
+      ],
+      "author": "sigmashakeinc",
+      "version": 6,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-waypoint",
+      "name": "Waypoint",
+      "description": "HashiCorp Waypoint is a tool to build, deploy, and manage applications across any platform. These rules govern deployment configuration safety and application management for AI agents.",
+      "tags": [
+        "waypoint"
+      ],
+      "technologies": [
+        "waypoint"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-weaviate",
+      "name": "Weaviate",
+      "description": "Weaviate is an open-source vector database that allows you to store data objects and vector embeddings. These rules govern schema definitions, query efficiency, and indexing best practices for AI agents.",
+      "tags": [
+        "weaviate"
+      ],
+      "technologies": [
+        "weaviate"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-webassembly",
+      "name": "Webassembly",
+      "description": "WebAssembly is a binary instruction format for a stack-based virtual machine. These rules govern module loading safety and security boundary enforcement for AI agents.",
+      "tags": [
+        "webassembly"
+      ],
+      "technologies": [
+        "webassembly"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-webgl",
+      "name": "Webgl",
+      "description": "WebGL is a JavaScript API for rendering high-performance interactive 3D and 2D graphics. These rules govern shader safety and resource management for AI agents.",
+      "tags": [
+        "webgl"
+      ],
+      "technologies": [
+        "webgl"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-webpack",
+      "name": "webpack",
+      "description": "webpack is a static module bundler for modern JavaScript applications. These rules govern plugin safety, security configurations, and build performance for AI agents.",
+      "tags": [
+        "webpack"
+      ],
+      "technologies": [
+        "webpack"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-webrtc",
+      "name": "Webrtc",
+      "description": "WebRTC is an open-source project that enables real-time communication in web browsers and mobile applications. These rules govern peer connection safety and media handling for AI agents.",
+      "tags": [
+        "webrtc"
+      ],
+      "technologies": [
+        "webrtc"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-windows",
+      "name": "Windows",
+      "description": "Windows is a major family of operating systems developed by Microsoft. These rules govern system security, administrative safety, and configuration best practices for AI agents.",
+      "tags": [
+        "windows"
+      ],
+      "technologies": [
+        "windows"
+      ],
+      "author": "sigmashakeinc",
+      "version": 6,
+      "attack": {
+        "techniques": [
+          "T1003",
+          "T1003.001",
+          "T1003.002",
+          "T1003.003",
+          "T1012",
+          "T1027",
+          "T1041",
+          "T1047",
+          "T1053.005",
+          "T1059.001",
+          "T1070.001",
+          "T1091",
+          "T1098",
+          "T1105",
+          "T1127",
+          "T1136.001",
+          "T1195",
+          "T1197",
+          "T1218",
+          "T1218.010",
+          "T1222.001",
+          "T1485",
+          "T1489",
+          "T1490",
+          "T1547.001",
+          "T1548.002",
+          "T1552.001",
+          "T1552.002",
+          "T1553.005",
+          "T1555",
+          "T1557",
+          "T1561.002",
+          "T1562",
+          "T1562.001",
+          "T1562.006",
+          "T1562.010",
+          "T1565.001",
+          "T1571"
+        ],
+        "tactics": [
+          "TA0001",
+          "TA0002",
+          "TA0003",
+          "TA0004",
+          "TA0005",
+          "TA0006",
+          "TA0007",
+          "TA0008",
+          "TA0010",
+          "TA0011",
+          "TA0040"
+        ]
+      }
+    },
+    {
+      "id": "rules-windsurf",
+      "name": "Windsurf",
+      "description": "",
+      "tags": [
+        "windsurf"
+      ],
+      "technologies": [
+        "windsurf"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-wrangler",
+      "name": "Wrangler",
+      "description": "Wrangler is Cloudflare's CLI for deploying Workers, managing D1, KV, R2, and Durable Objects. These rules protect AI agents from destructive remote-database operations, secrets leakage in wrangler.toml, missing compatibility dates, public-bucket misconfiguration, and production deploys without environment gates.",
+      "tags": [
+        "wrangler"
+      ],
+      "technologies": [
+        "wrangler"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-xamarin",
+      "name": "Xamarin",
+      "description": "Xamarin is an open-source platform for building modern and performant applications for iOS, Android, and Windows with .NET. These rules govern native interop and application security for AI agents.",
+      "tags": [
+        "xamarin"
+      ],
+      "technologies": [
+        "xamarin"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-xgboost",
+      "name": "Xgboost",
+      "description": "XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable. These rules govern model parameter safety and data handling for AI agents.",
+      "tags": [
+        "xgboost"
+      ],
+      "technologies": [
+        "xgboost"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-yarn",
+      "name": "Yarn",
+      "description": "Yarn is a package manager that doubles as a project manager. These rules govern dependency version pinning and lockfile integrity for AI agents.",
+      "tags": [
+        "yarn"
+      ],
+      "technologies": [
+        "yarn"
+      ],
+      "author": "sigmashakeinc",
+      "version": 3,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    },
+    {
+      "id": "rules-zig",
+      "name": "Zig",
+      "description": "Zig is a general-purpose programming language and toolchain for maintaining robust, optimal and reusable software. These rules govern memory management safety and coding best practices for AI agents.",
+      "tags": [
+        "zig",
+        "zig-alloc-missing-defer",
+        "zig-extern-ffi-no-bounds",
+        "zig-intcast-unchecked",
+        "zig-inttoptr-banned",
+        "zig-ptrcast-unjustified",
+        "zig-unreachable-in-lib"
+      ],
+      "technologies": [
+        "zig",
+        "zig-alloc-missing-defer",
+        "zig-extern-ffi-no-bounds",
+        "zig-intcast-unchecked",
+        "zig-inttoptr-banned",
+        "zig-ptrcast-unjustified",
+        "zig-unreachable-in-lib"
+      ],
+      "author": "sigmashakeinc",
+      "version": 4,
+      "attack": {
+        "techniques": [],
+        "tactics": []
+      }
+    }
+  ]
+}
